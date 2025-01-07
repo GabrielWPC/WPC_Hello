@@ -1,0 +1,14 @@
+# CmakeLists.txt cmake文件名大小不敏感
+
+#指定cmake最低版本
+cmake_minimum_required(VERSION 3.20)
+
+#构建项目的名称
+project(first_cmake)
+
+#构建执行程序
+add_executable(first_cmake a.c)
+
+set_target_properties(first_cmake PROPERTIES
+    OUTPUT_NAME "../first_cmake"
+)
